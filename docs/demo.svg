@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="392" viewBox="0 0 880 392" role="img" aria-label="Salida de python3 lab.py demo">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 13px; }
+      .head { fill: #38bdf8; font-weight: 600; }
+      .txt  { fill: #cbd5e1; }
+      .dim  { fill: #64748b; }
+      .key  { fill: #fbbf24; font-weight: 600; }
+      .ok   { fill: #34d399; font-weight: 600; }
+      .err  { fill: #f87171; font-weight: 600; }
+      .cmd  { fill: #e2e8f0; font-weight: 600; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="879" height="391" rx="14" fill="#0b1220" stroke="#1e293b"/>
+  <line x1="1" y1="42" x2="879" y2="42" stroke="#1e293b"/>
+  <circle cx="24" cy="21" r="5.5" fill="#ef4444"/>
+  <circle cx="44" cy="21" r="5.5" fill="#f59e0b"/>
+  <circle cx="64" cy="21" r="5.5" fill="#22c55e"/>
+  <text x="440" y="25" text-anchor="middle" class="mono" fill="#64748b" font-size="12">python3 lab.py demo</text>
+
+  <text x="22" y="66" class="mono"><tspan class="ok">$</tspan><tspan class="cmd"> python3 lab.py demo</tspan></text>
+
+  <text x="22" y="108" class="mono head">== 1. Primitivas Crypto1: vector ChameleonUltra ==</text>
+  <text x="22" y="129" class="mono txt">ks0=ac93c1a4 ks1=baa3c92b nr_enc=b1e1b891 ar=f0928568 ks2=dc652720 ar_enc=2cf7a248</text>
+  <text x="22" y="150" class="mono">vector C: <tspan class="ok">OK</tspan></text>
+
+  <text x="22" y="192" class="mono head">== 2. mfkey32v2: dos trazas {Nr},{Ar} con la misma clave ==</text>
+  <text x="22" y="213" class="mono">uid=2a234f80 clave real=<tspan class="key">a0a1a2a3a4a5</tspan></text>
+  <text x="22" y="234" class="mono">clave recuperada: <tspan class="key">a0a1a2a3a4a5</tspan><tspan class="dim"> (18.94s) -&gt; </tspan><tspan class="ok">OK</tspan></text>
+
+  <text x="22" y="276" class="mono head">== 3. mfkey64: una traza completa (Nt,{Nr},{Ar},{At}) ==</text>
+  <text x="22" y="297" class="mono">clave recuperada: <tspan class="key">a0a1a2a3a4a5</tspan><tspan class="dim"> (6.01s) -&gt; </tspan><tspan class="ok">OK</tspan></text>
+
+  <text x="22" y="339" class="mono head">== 5. Tarjeta endurecida (Ar/At aleatorios): mfkey32v2 no aplica ==</text>
+  <text x="22" y="360" class="mono">clave recuperada: no encontrada<tspan class="dim"> (23.27s) -&gt; </tspan><tspan class="err">FALLO esperado</tspan></text>
+</svg>
